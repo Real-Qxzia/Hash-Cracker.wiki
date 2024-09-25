@@ -1,1 +1,1 @@
-FIle
+(Download Latest Release)[https://github.com/Real-Qxzia/Hash-Cracker/releases/download/v1.1.0/Hash_Cracker.zip]
